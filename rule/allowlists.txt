@@ -490,6 +490,7 @@ w1.kskwai.com
 waimai-guide.ele.me
 wan.douyu.com
 waphn.189.cn
+wcdnga.com
 weather-analytics-events.apple.com
 weather-data.apple.com.akadns.net
 weatherkit.apple.com
